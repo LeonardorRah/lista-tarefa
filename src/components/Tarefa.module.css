@@ -1,0 +1,28 @@
+/* Botão de alerta */
+.alerta {
+    background-color: #f44336;
+    padding: 10px 16px;
+    border: none;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.alerta:hover {
+    background-color:#d32f2f;
+}
+
+
+.item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 6px 0;
+    border-bottom: 1px solid #eee;
+}
+
+/* Texto de tarefa concluída */
+.concluida {
+    text-decoration: line-through;
+    color: #999;
+}
